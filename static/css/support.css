@@ -1,0 +1,21 @@
+.faq-item  {
+    background: var(--card-bg);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    padding: 4px 16px;
+    box-shadow: 0 2px 8px var(--shadow);
+}
+.faq-item summary  {
+    cursor: pointer;
+    font-weight: 600;
+    padding: 12px 0;
+}
+.faq-item p  {
+    padding-bottom: 12px;
+    margin-bottom: 0;
+}
+
+.faq-only {
+    max-width: 800px;
+    margin: 0 auto;
+}

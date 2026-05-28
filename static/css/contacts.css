@@ -1,0 +1,16 @@
+.contacts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.contact-card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 5px 15px var(--shadow);
+}
+
+@media (max-width: 768px) {
+    .contacts-grid { grid-template-columns: 1fr; }
+}

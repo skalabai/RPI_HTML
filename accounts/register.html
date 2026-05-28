@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — аренда электросамокатов</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../static/css/base.css">
+    
+<link rel="stylesheet" href="../static/css/pages.css">
+<link rel="stylesheet" href="../static/css/accounts.css">
+
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="site-nav">
+                <a href="../index.html" class="logo-container">
+                    <div class="logo-img">RW</div>
+                    <span class="logo">RobWheel</span>
+                </a>
+                <button type="button" class="nav-toggle" aria-label="Меню" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="nav-links" id="main-nav">
+                    <a href="../pages/about.html" >О нас</a>
+                    <a href="../pages/tariffs.html" >Тарифы</a>
+                    <a href="../pages/cities.html" >Города</a>
+                    <a href="../pages/support.html" >Поддержка</a>
+                    <a href="../pages/contacts.html" >Контакты</a>
+<div class="nav-auth">
+                        
+                        <a href="../accounts/login.html">Войти</a>
+                        <a href="../accounts/register.html">Регистрация</a>
+                        
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    
+
+    <main>
+        
+<section class="page-hero">
+    <div class="container">
+        <h1>Регистрация</h1>
+        <p class="page-lead">Создайте аккаунт RobWheel.</p>
+    </div>
+</section>
+<section class="page-content">
+    <div class="container auth-box">
+        <form method="post" class="auth-form" novalidate>
+            <input type="hidden" name="csrfmiddlewaretoken" value="Lzwt9MKFZQKxvrnCQGtnr9CTXsgG5vDM4SzIeDIjGon1JUFXFMdSxvudqPSeEW1s">
+            
+            
+            <div class="form-row">
+                <label for="id_username">Имя пользователя</label>
+                <input type="text" name="username" maxlength="150" autocapitalize="none" autocomplete="username" autofocus required aria-describedby="id_username_helptext" id="id_username">
+                <span class="field-help">Обязательное поле. Не более 150 символов. Только буквы, цифры и символы @/./+/-/_.</span>
+                
+            </div>
+            
+            <div class="form-row">
+                <label for="id_email">Email</label>
+                <input type="email" name="email" maxlength="320" required id="id_email">
+                
+                
+            </div>
+            
+            <div class="form-row">
+                <label for="id_password1">Пароль</label>
+                <input type="password" name="password1" autocomplete="new-password" required aria-describedby="id_password1_helptext" id="id_password1">
+                <span class="field-help"><ul><li>Пароль не должен быть слишком похож на другую вашу личную информацию.</li><li>Ваш пароль должен содержать как минимум 8 символов.</li><li>Пароль не должен быть слишком простым и распространенным.</li><li>Пароль не может состоять только из цифр.</li></ul></span>
+                
+            </div>
+            
+            <div class="form-row">
+                <label for="id_password2">Подтверждение пароля</label>
+                <input type="password" name="password2" autocomplete="new-password" required aria-describedby="id_password2_helptext" id="id_password2">
+                <span class="field-help">Для подтверждения введите, пожалуйста, пароль ещё раз.</span>
+                
+            </div>
+            
+            <button type="submit" class="btn">Зарегистрироваться</button>
+        </form>
+        <p class="auth-alt">Уже есть аккаунт? <a href="../accounts/login.html">Войти</a></p>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <span class="footer-logo">RobWheel</span>
+                <p>Умная микромобильность для города: самокаты, подписки и поддержка 24/7.</p>
+                <div class="social-links">
+                    <a href="" target="_blank" rel="noopener" aria-label="VK"><i class="fab fa-vk"></i></a>
+                    <a href="" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Компания</h4>
+                <a href="../pages/about.html">О RobWheel</a>
+                <a href="../pages/cities.html">Города</a>
+                <a href="../pages/contacts.html">Контакты</a>
+            </div>
+            <div class="footer-column">
+                <h4>Сервис</h4>
+                <a href="../pages/tariffs.html">Тарифы</a>
+                <a href="../pages/support.html">Поддержка</a>
+                <a href="../pages/contacts.html">Контакты</a>
+            </div>
+            <div class="footer-column">
+                <h4>Правовая информация</h4>
+                <a href="../pages/legal/terms.html">Условия использования</a>
+                <a href="../pages/legal/privacy.html">Конфиденциальность</a>
+                <a href="../pages/legal/parking.html">Парковка</a>
+                <a href="../pages/legal/safety.html">Безопасность</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 RobWheel</p>
+        </div>
+    </div>
+</footer>
+
+
+    <script src="../static/js/site.js"></script>
+    
+</body>
+</html>

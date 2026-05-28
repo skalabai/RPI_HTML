@@ -1,0 +1,10 @@
+.legal-text .container  {
+    max-width: 800px;
+}
+.legal-text p  {
+    margin-bottom: 16px;
+}
+.copyright a  {
+    color: var(--text-light);
+    margin-left: 8px;
+}

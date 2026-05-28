@@ -1,0 +1,56 @@
+.map-page {
+    max-width: 900px;
+}
+
+.map-container {
+    width: 100%;
+    height: 450px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+    margin-bottom: 24px;
+}
+
+.map-address {
+    background: var(--card-bg, #fff);
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.map-address p {
+    margin: 0 0 10px;
+    color: var(--text-light);
+}
+
+.map-address p:last-child {
+    margin-bottom: 0;
+}
+
+.map-address i {
+    color: var(--primary);
+    margin-right: 8px;
+    width: 18px;
+}
+
+.map-address a {
+    color: var(--primary);
+}
+
+.map-notice {
+    padding: 24px;
+    background: rgba(232, 93, 4, 0.08);
+    border: 1px solid rgba(232, 93, 4, 0.2);
+    border-radius: 12px;
+    color: var(--text);
+}
+
+.map-notice code {
+    font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+    .map-container {
+        height: 320px;
+    }
+}

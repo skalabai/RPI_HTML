@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Города — аренда электросамокатов</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../static/css/base.css">
+    
+<link rel="stylesheet" href="../static/css/pages.css">
+<link rel="stylesheet" href="../static/css/cities.css">
+
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="site-nav">
+                <a href="../index.html" class="logo-container">
+                    <div class="logo-img">RW</div>
+                    <span class="logo">RobWheel</span>
+                </a>
+                <button type="button" class="nav-toggle" aria-label="Меню" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="nav-links" id="main-nav">
+                    <a href="../pages/about.html" >О нас</a>
+                    <a href="../pages/tariffs.html" >Тарифы</a>
+                    <a href="../pages/cities.html" class="active">Города</a>
+                    <a href="../pages/support.html" >Поддержка</a>
+                    <a href="../pages/contacts.html" >Контакты</a>
+<div class="nav-auth">
+                        
+                        <a href="../accounts/login.html">Войти</a>
+                        <a href="../accounts/register.html">Регистрация</a>
+                        
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    
+
+    <main>
+        
+<section class="page-hero">
+    <div class="container">
+        <h1>Города RobWheel</h1>
+        <p class="page-lead">Карта зон парковки и доступных самокатов — в приложении. Ниже актуальный список городов.</p>
+    </div>
+</section>
+<section class="page-content">
+    <div class="container">
+        <div class="city-grid">
+            
+            <article class="city-card city-card--active">
+                <h3><a href="/cities/moscow/">Москва</a></h3>
+                
+                <span class="city-status">Работает</span>
+                
+                <p><strong>620</strong> самокатов</p>
+                
+                <p class="city-zones">ЦАО, СВАО, ЮЗАО</p>
+                
+                
+                <p class="city-manager"><i class="fas fa-user"></i> Алексей Орлов</p>
+                
+                <a href="/cities/moscow/" class="btn btn-secondary btn-sm">Подробнее</a>
+            </article>
+            
+            <article class="city-card city-card--active">
+                <h3><a href="/cities/spb/">Санкт-Петербург</a></h3>
+                
+                <span class="city-status">Работает</span>
+                
+                <p><strong>410</strong> самокатов</p>
+                
+                <p class="city-zones">Центр, Василеостровский</p>
+                
+                
+                <p class="city-manager"><i class="fas fa-user"></i> Мария Волкова</p>
+                
+                <a href="/cities/spb/" class="btn btn-secondary btn-sm">Подробнее</a>
+            </article>
+            
+            <article class="city-card city-card--active">
+                <h3><a href="/cities/kazan/">Казань</a></h3>
+                
+                <span class="city-status">Работает</span>
+                
+                <p><strong>180</strong> самокатов</p>
+                
+                <p class="city-zones">Центр, Кремлёвская</p>
+                
+                
+                <p class="city-manager"><i class="fas fa-user"></i> Ильдар Сафин</p>
+                
+                <a href="/cities/kazan/" class="btn btn-secondary btn-sm">Подробнее</a>
+            </article>
+            
+            <article class="city-card city-card--active">
+                <h3><a href="/cities/nizhny-novgorod/">Нижний Новгород</a></h3>
+                
+                <span class="city-status">Работает</span>
+                
+                <p><strong>120</strong> самокатов</p>
+                
+                <p class="city-zones">Центр</p>
+                
+                
+                <p class="city-manager"><i class="fas fa-user"></i> Ольга Князева</p>
+                
+                <a href="/cities/nizhny-novgorod/" class="btn btn-secondary btn-sm">Подробнее</a>
+            </article>
+            
+            <article class="city-card city-card--soon">
+                <h3><a href="/cities/ekaterinburg/">Екатеринбург</a></h3>
+                
+                <span class="city-status city-status--soon">Скоро</span>
+                
+                <p><strong>95</strong> самокатов</p>
+                
+                <p class="city-zones">Центр</p>
+                
+                
+                <p class="city-manager"><i class="fas fa-user"></i> Денис Рыбаков</p>
+                
+                <a href="/cities/ekaterinburg/" class="btn btn-secondary btn-sm">Подробнее</a>
+            </article>
+            
+            <article class="city-card city-card--soon">
+                <h3><a href="/cities/krasnodar/">Краснодар</a></h3>
+                
+                <span class="city-status city-status--soon">Скоро</span>
+                
+                <p><strong>80</strong> самокатов</p>
+                
+                <p class="city-zones">Центр</p>
+                
+                
+                <p class="city-manager"><i class="fas fa-user"></i> Елена Громова</p>
+                
+                <a href="/cities/krasnodar/" class="btn btn-secondary btn-sm">Подробнее</a>
+            </article>
+            
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <span class="footer-logo">RobWheel</span>
+                <p>Умная микромобильность для города: самокаты, подписки и поддержка 24/7.</p>
+                <div class="social-links">
+                    <a href="https://vk.com/robwheel" target="_blank" rel="noopener" aria-label="VK"><i class="fab fa-vk"></i></a>
+                    <a href="https://t.me/robwheel" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="https://instagram.com/robwheel" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com/@robwheel" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Компания</h4>
+                <a href="../pages/about.html">О RobWheel</a>
+                <a href="../pages/cities.html">Города</a>
+                <a href="../pages/contacts.html">Контакты</a>
+            </div>
+            <div class="footer-column">
+                <h4>Сервис</h4>
+                <a href="../pages/tariffs.html">Тарифы</a>
+                <a href="../pages/support.html">Поддержка</a>
+                <a href="../pages/contacts.html">Контакты</a>
+            </div>
+            <div class="footer-column">
+                <h4>Правовая информация</h4>
+                <a href="../pages/legal/terms.html">Условия использования</a>
+                <a href="../pages/legal/privacy.html">Конфиденциальность</a>
+                <a href="../pages/legal/parking.html">Парковка</a>
+                <a href="../pages/legal/safety.html">Безопасность</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 RobWheel</p>
+        </div>
+    </div>
+</footer>
+
+
+    <script src="../static/js/site.js"></script>
+    
+</body>
+</html>
